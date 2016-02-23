@@ -1,0 +1,1 @@
+The most important part of a CLI program is the command lines. By using this app framework, that makes build a CLI style VisualBasic program so easy. 
